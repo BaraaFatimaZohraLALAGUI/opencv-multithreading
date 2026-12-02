@@ -1,0 +1,5 @@
+# Python 3.10 - 3.12
+opencv-contrib-python>=4.8   # the contrib build is required: cv2.bgsegm (MOG background subtractor) is not in opencv-python
+numpy
+imutils
+ultralytics>=8.2             # YOLOv9 / YOLOv10 weights
